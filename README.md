@@ -1,4 +1,4 @@
-# nhom_3
+# nhom_2
 1. Nguyễn Minh Lâm - 26A1001D0183 - V1
 2. Lê Tùng Dương - 26A1001D0101 - V2
 3. Nguyễn Đình Tuấn - 26A1001D0317 - V3
